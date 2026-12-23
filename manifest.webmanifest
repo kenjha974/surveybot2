@@ -1,0 +1,10 @@
+{
+  "name": "SurveyBot 2.0",
+  "short_name": "SurveyBot",
+  "description": "Assistant personnel pour organiser ses sondages et gains confirmés.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#172554",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
